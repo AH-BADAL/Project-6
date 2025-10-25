@@ -1,0 +1,50 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  
+}
+
+div{
+    height: 300px;
+    width: 300px;
+    margin-right: 40px;
+    margin-bottom: 20px;
+  }
+
+  .Hi-Badol{
+    height: 300px;
+    width: 300px;
+    background: skyblue;
+    border-radius: 4px;
+  }
+  .free-fire{
+    height: 300px;
+    width: 300px;
+    background: skyblue;
+    border-radius: 4px;
+  }
+  .hi-baby{
+    height: 300px;
+    width: 300px;
+    background: skyblue;
+   border-radius: 4px;
+  }
+  
+h6{
+    font-size: 50px;
+    color:black;
+    font-family: monospace;
+    text-align:center;
+    justify-content: center;
+    align-items: center;
+    background: skyblue;
+    display:block;
+    height: 80px;
+  }
+
+  .main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+  }
